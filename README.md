@@ -11,9 +11,6 @@
 
 ##
 
-  
- ![LivAristides GitHub stats](https://github-readme-stats.vercel.app/api?username=LivAristides&show_icons=true&theme=radical) 
-
 
 <p>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" height="40"/>
