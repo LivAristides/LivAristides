@@ -4,8 +4,8 @@
 
 ##
 
-- 📚 Estudante de Análise e Desenvolvimento de Sistemas na Fatec Itu
-- 💻 Desenvolvedora Backend Júnior | SQL Server | Banco de Dados | Spring Boot
+- 📚 Formada em Análise e Desenvolvimento de Sistemas pela Fatec Itu
+- 💻 Analista de Dados Júnior | SQL Server | MySQL | Business Intelligence | Banco de Dados
 - 😄 Ela/Dela
 
 
